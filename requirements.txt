@@ -1,0 +1,6 @@
+requests
+python-dotenv
+typer[all]
+rich
+streamlit
+pandas
